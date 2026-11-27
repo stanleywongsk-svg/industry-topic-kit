@@ -1,0 +1,4 @@
+interface:
+  display_name: "99 行業出帖靈感助手"
+  short_description: "按行業、客人及平台產出具體題目，揀題後寫成香港繁體中文帖文或口播稿"
+  default_prompt: "用 $industry-topic-kit 幫我按行業、目標客人同平台諗 10 條內容題目，等我揀好再起稿。"
